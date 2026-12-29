@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#341027">
+  <title>Libro de recuerdos · Los 15 de Martina</title>
+  <link rel="stylesheet" href="/pizarra.css?v=nubes">
+  <script src="/vendor/signalr.min.js" defer></script>
+  <script src="/vendor/qrcode.js" defer></script>
+  <script src="/estilos-firma.js?v=digicam" defer></script>
+  <script src="/pantalla.js?v=vercel" defer></script>
+</head>
+<body class="screen">
+  <div class="celestial" aria-hidden="true">
+    <div class="orbit orbit-a">
+      <img class="orbit-ball" src="/imagenes/bola.webp" alt="">
+      <img class="orbit-star" src="/imagenes/estrella.webp" alt="">
+    </div>
+    <div class="orbit orbit-b">
+      <img class="orbit-ball" src="/imagenes/bola.webp" alt="">
+      <img class="orbit-star" src="/imagenes/estrella.webp" alt="">
+    </div>
+    <i class="spark spark-a">✧</i><i class="spark spark-b">✦</i>
+    <i class="spark spark-c">✧</i><i class="spark spark-d">✦</i>
+  </div>
+  <main class="screen-page">
+    <header class="screen-head">
+      <div>
+        <p class="signature">Martina <span aria-hidden="true">✦</span> Mis 15</p>
+        <h1>Mi cuadro de recuerdos</h1>
+        <p id="typing" role="status"></p>
+      </div>
+      <aside class="qr-panel" aria-label="Enlace para participar">
+        <a id="join-link" href="/" aria-label="Abrir formulario de invitados">
+          <img id="qr" alt="Escaneá el QR para escribirle a Martina" width="152" height="152" hidden>
+          <strong>Escaneá y dejá tu firma</strong>
+        </a>
+      </aside>
+    </header>
+
+    <button class="book-cover" id="open-book" type="button" aria-controls="book" aria-expanded="false">
+      <span class="cover-title">Los 15 de <i>Martina</i></span>
+      <span class="cover-action">Abrir el libro <span aria-hidden="true">↗</span></span>
+    </button>
+
+    <section class="signature-board" id="book" aria-label="Cuadro de firmas de Martina" tabindex="-1" hidden>
+      <div class="signature-zone zone-nw" data-position="arriba-izq" aria-label="Dedicatorias arriba a la izquierda"></div>
+      <div class="signature-zone zone-ne" data-position="arriba-der" aria-label="Dedicatorias arriba a la derecha"></div>
+      <figure class="martina-portrait">
+        <img src="/imagenes/martina-retrato.webp" width="900" height="1200" alt="Martina con su vestido rosa y tiara, entre rosas y luces cálidas">
+      </figure>
+      <div class="signature-zone zone-sw" data-position="abajo-izq" aria-label="Dedicatorias abajo a la izquierda"></div>
+      <div class="signature-zone zone-se" data-position="abajo-der" aria-label="Dedicatorias abajo a la derecha"></div>
+    </section>
+
+    <footer class="screen-controls">
+      <p id="connection" role="status"></p>
+      <nav id="page-controls" class="page-controls" aria-label="Ver más dedicatorias" hidden>
+        <button id="previous" class="quiet" type="button" aria-label="Cuadro anterior">‹</button>
+        <span id="page-number" role="status"></span>
+        <button id="next" class="quiet" type="button" aria-label="Cuadro siguiente">›</button>
+      </nav>
+      <div class="screen-actions">
+        <button id="latest" class="quiet" type="button" hidden>Volver al vivo</button>
+        <button id="fullscreen" class="quiet" type="button">Pantalla completa</button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
